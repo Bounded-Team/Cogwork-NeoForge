@@ -1,0 +1,13 @@
+{
+  "item.armor.equip_copper": {
+    "subtitle": "subtitles.cogwork.item.armor.equip_copper",
+    "sounds": [
+      "cogwork:item/armor/equip_copper1",
+      "cogwork:item/armor/equip_copper2",
+      "cogwork:item/armor/equip_copper3",
+      "cogwork:item/armor/equip_copper4",
+      "cogwork:item/armor/equip_copper5",
+      "cogwork:item/armor/equip_copper6"
+    ]
+  }
+}

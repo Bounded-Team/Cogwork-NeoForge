@@ -1,0 +1,128 @@
+package com.boundedteam.cogwork.common.properties;
+
+import com.boundedteam.cogwork.common.properties.holder.CogworkMapColor;
+import net.minecraft.core.BlockPos;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.level.BlockGetter;
+import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
+import net.minecraft.world.level.material.MapColor;
+
+public class CogworkBlockProperties {
+    public static BlockBehaviour.Properties mudProperties(MapColor mapColor) {
+        return BlockBehaviour.Properties.of()
+                .mapColor(mapColor)
+                .strength(0.5F, 0.5F)
+                .sound(SoundType.MUD)
+                .isValidSpawn(CogworkBlockProperties::always)
+                .isRedstoneConductor(CogworkBlockProperties::always)
+                .isViewBlocking(CogworkBlockProperties::always)
+                .isSuffocating(CogworkBlockProperties::always);
+    }
+    public static BlockBehaviour.Properties nyliumProperties() {
+        return BlockBehaviour.Properties.of()
+                .mapColor(CogworkMapColor.BLANCHED_NYLIUM)
+                .instrument(NoteBlockInstrument.BASEDRUM)
+                .requiresCorrectToolForDrops()
+                .strength(0.4F)
+                .sound(SoundType.NYLIUM)
+                .randomTicks();
+    }
+
+    public static BlockBehaviour.Properties sandProperties() {
+        return BlockBehaviour.Properties.of()
+                .sound(SoundType.SAND)
+                .instrument(NoteBlockInstrument.SNARE)
+                .strength(0.5F);
+    }
+    public static BlockBehaviour.Properties stoneProperties() {
+        return BlockBehaviour.Properties.of()
+                .mapColor(MapColor.STONE)
+                .sound(SoundType.STONE)
+                .instrument(NoteBlockInstrument.BASEDRUM)
+                .requiresCorrectToolForDrops()
+                .strength(1.5F, 6.0F);
+    }
+    public static BlockBehaviour.Properties deepslateProperties() {
+        return BlockBehaviour.Properties.of()
+                .mapColor(MapColor.DEEPSLATE)
+                .sound(SoundType.DEEPSLATE)
+                .instrument(NoteBlockInstrument.BASEDRUM)
+                .requiresCorrectToolForDrops()
+                .strength(3.0F, 6.0F);
+    }
+    public static BlockBehaviour.Properties blackstoneProperties() {
+        return BlockBehaviour.Properties.of()
+                .mapColor(MapColor.COLOR_BLACK)
+                .instrument(NoteBlockInstrument.BASEDRUM)
+                .requiresCorrectToolForDrops()
+                .strength(1.5F, 6.0F);
+    }
+    public static BlockBehaviour.Properties calciteStoneProperties(MapColor mapColor) {
+        return BlockBehaviour.Properties.of()
+                .mapColor(mapColor)
+                .sound(SoundType.CALCITE)
+                .instrument(NoteBlockInstrument.BASEDRUM)
+                .requiresCorrectToolForDrops()
+                .strength(0.75F);
+    }
+    public static BlockBehaviour.Properties marbleBlockProperties(MapColor mapColor) {
+        return BlockBehaviour.Properties.of()
+                .mapColor(mapColor)
+                .instrument(NoteBlockInstrument.BASEDRUM)
+                .requiresCorrectToolForDrops()
+                .strength(1.5f, 6.0f);
+    }
+    public static BlockBehaviour.Properties redOxideStoneBlockProperties(MapColor mapColor) {
+        return BlockBehaviour.Properties.of()
+                .mapColor(mapColor)
+                .instrument(NoteBlockInstrument.BASEDRUM)
+                .requiresCorrectToolForDrops()
+                .strength(1.5f, 6.0f);
+    }
+
+    public static BlockBehaviour.Properties ironProperties() {
+        return BlockBehaviour.Properties.of()
+                .mapColor(MapColor.METAL)
+                .instrument(NoteBlockInstrument.IRON_XYLOPHONE)
+                .requiresCorrectToolForDrops()
+                .strength(5.0F, 6.0F)
+                .sound(SoundType.COPPER);
+    }
+    public static BlockBehaviour.Properties tinProperties() {
+        return BlockBehaviour.Properties.of()
+                .mapColor(CogworkMapColor.TIN)
+                .instrument(NoteBlockInstrument.IRON_XYLOPHONE)
+                .requiresCorrectToolForDrops()
+                .strength(5.0F, 6.0F)
+                .sound(SoundType.COPPER);
+    }
+    public static BlockBehaviour.Properties bronzeProperties() {
+        return BlockBehaviour.Properties.of()
+                .mapColor(CogworkMapColor.BRONZE)
+                .instrument(NoteBlockInstrument.IRON_XYLOPHONE)
+                .requiresCorrectToolForDrops()
+                .strength(5.0F, 6.0F)
+                .sound(SoundType.COPPER);
+    }
+    public static BlockBehaviour.Properties calciteMetalProperties(MapColor mapColor) {
+        return BlockBehaviour.Properties.of()
+                .mapColor(CogworkMapColor.CALCITE)
+                .sound(SoundType.CALCITE)
+                .instrument(NoteBlockInstrument.BASEDRUM)
+                .requiresCorrectToolForDrops()
+                .strength(0.75F);
+    }
+
+
+
+    public static boolean always(BlockState state, BlockGetter level, BlockPos pos) {
+        return true;
+    }
+
+    public static boolean always(BlockState blockState, BlockGetter blockGetter, BlockPos blockPos, EntityType<?> entityType) {
+        return true;
+    }
+}
