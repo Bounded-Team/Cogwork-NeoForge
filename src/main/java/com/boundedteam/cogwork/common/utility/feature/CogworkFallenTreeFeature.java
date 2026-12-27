@@ -1,3 +1,7 @@
+/**
+ * Contains AI Code
+ **/
+
 package com.boundedteam.cogwork.common.utility.feature;
 
 import com.boundedteam.cogwork.common.properties.holder.CogworkFlammableRotatedPillarBlock;

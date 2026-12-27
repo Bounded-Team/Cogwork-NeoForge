@@ -1,6 +1,7 @@
 package com.boundedteam.cogwork;
 
 import com.boundedteam.cogwork.common.item.registry.CogworkItems;
+import com.boundedteam.cogwork.common.utility.CogworkFeatures;
 import com.boundedteam.cogwork.common.utility.CogworkSoundEvents;
 import org.slf4j.Logger;
 
@@ -43,6 +44,7 @@ public class Cogwork {
         CogworkItems.register(modEventBus);
         CogworkSoundEvents.SOUND_EVENTS.register(modEventBus);
         CogworkCreativeTabs.register(modEventBus);
+        CogworkFeatures.register(modEventBus);
     }
 
     private void commonSetup(FMLCommonSetupEvent event) {
