@@ -4,6 +4,7 @@ import com.boundedteam.cogwork.common.properties.holder.CogworkMapColor;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.level.BlockGetter;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.DropExperienceBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -60,6 +61,13 @@ public class CogworkBlockProperties {
                 .instrument(NoteBlockInstrument.BASEDRUM)
                 .requiresCorrectToolForDrops()
                 .strength(1.5F, 6.0F);
+    }
+    public static DropExperienceBlock.Properties editableDropExperienceStoneProperties(MapColor mapColor, SoundType soundType, NoteBlockInstrument noteBlockInstrument) {
+        return DropExperienceBlock.Properties.of()
+                .mapColor(mapColor)
+                .sound(soundType)
+                .instrument(noteBlockInstrument)
+                .requiresCorrectToolForDrops();
     }
     public static BlockBehaviour.Properties deepslateProperties() {
         return BlockBehaviour.Properties.of()
