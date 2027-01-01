@@ -149,6 +149,8 @@ publishing {
     publications {
         register('mavenJava', MavenPublication) {
             from components.java
+            artifactId = mod_id
+            version = "${minecraft_version}-${mod_version}"
         }
     }
     repositories {
