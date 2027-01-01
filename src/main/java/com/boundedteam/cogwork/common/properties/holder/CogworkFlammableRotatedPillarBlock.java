@@ -1,3 +1,7 @@
+/**
+ * Contains AI Code
+**/
+
 package com.boundedteam.cogwork.common.properties.holder;
 
 //import net.boundeddev.recamped.common.block.ReCampedNaturalBlocks;

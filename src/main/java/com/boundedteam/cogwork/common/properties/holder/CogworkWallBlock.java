@@ -1,3 +1,7 @@
+/**
+ * Contains AI Code
+**/
+
 package com.boundedteam.cogwork.common.properties.holder;
 
 //import com.degroni.everything_deco.common.block.registry.EDWalls;

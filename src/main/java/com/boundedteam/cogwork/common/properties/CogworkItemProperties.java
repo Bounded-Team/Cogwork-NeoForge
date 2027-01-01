@@ -8,7 +8,7 @@ public class CogworkItemProperties {
         return new Item.Properties()
                 .food(foodProperties);
     }
-    public static Item.Properties dishItem (FoodProperties foodProperties) {
+    public static Item.Properties dishItem(FoodProperties foodProperties) {
         return new Item.Properties()
                 .food(foodProperties);
     }
