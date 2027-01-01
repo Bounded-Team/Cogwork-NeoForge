@@ -1,6 +1,6 @@
 /**
  * Contains AI Code
- **/
+**/
 
 package com.boundedteam.cogwork.common.utility.feature;
 

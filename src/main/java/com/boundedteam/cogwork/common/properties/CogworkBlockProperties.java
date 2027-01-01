@@ -21,25 +21,32 @@ public class CogworkBlockProperties {
                 .isViewBlocking(CogworkBlockProperties::always)
                 .isSuffocating(CogworkBlockProperties::always);
     }
-    public static BlockBehaviour.Properties nyliumProperties() {
+    public static BlockBehaviour.Properties nyliumProperties(MapColor mapColor) {
         return BlockBehaviour.Properties.of()
-                .mapColor(CogworkMapColor.BLANCHED_NYLIUM)
+                .mapColor(mapColor)
                 .instrument(NoteBlockInstrument.BASEDRUM)
                 .requiresCorrectToolForDrops()
                 .strength(0.4F)
                 .sound(SoundType.NYLIUM)
                 .randomTicks();
     }
-
-    public static BlockBehaviour.Properties sandProperties() {
+    public static BlockBehaviour.Properties sandProperties(MapColor mapColor) {
         return BlockBehaviour.Properties.of()
+                .mapColor(mapColor)
                 .sound(SoundType.SAND)
                 .instrument(NoteBlockInstrument.SNARE)
                 .strength(0.5F);
     }
-    public static BlockBehaviour.Properties stoneProperties() {
+
+    public static BlockBehaviour.Properties mudOreProperties() {
         return BlockBehaviour.Properties.of()
-                .mapColor(MapColor.STONE)
+                .mapColor(MapColor.COLOR_BROWN)
+                .strength(5.0F)
+                .sound(SoundType.PACKED_MUD);
+    }
+    public static BlockBehaviour.Properties stoneProperties(MapColor mapColor) {
+        return BlockBehaviour.Properties.of()
+                .mapColor(mapColor)
                 .sound(SoundType.STONE)
                 .instrument(NoteBlockInstrument.BASEDRUM)
                 .requiresCorrectToolForDrops()
@@ -73,14 +80,14 @@ public class CogworkBlockProperties {
                 .mapColor(mapColor)
                 .instrument(NoteBlockInstrument.BASEDRUM)
                 .requiresCorrectToolForDrops()
-                .strength(1.5f, 6.0f);
+                .strength(1.5f, 4.8f);
     }
-    public static BlockBehaviour.Properties redOxideStoneBlockProperties(MapColor mapColor) {
+    public static BlockBehaviour.Properties redOxideStoneBlockProperties() {
         return BlockBehaviour.Properties.of()
-                .mapColor(mapColor)
+                .mapColor(MapColor.COLOR_RED)
                 .instrument(NoteBlockInstrument.BASEDRUM)
                 .requiresCorrectToolForDrops()
-                .strength(1.5f, 6.0f);
+                .strength(1.5f, 6.5f);
     }
 
     public static BlockBehaviour.Properties ironProperties() {

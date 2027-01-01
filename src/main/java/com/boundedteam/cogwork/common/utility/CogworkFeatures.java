@@ -3,10 +3,8 @@ package com.boundedteam.cogwork.common.utility;
 import com.boundedteam.cogwork.Cogwork;
 import com.boundedteam.cogwork.common.utility.config.CogworkFallenTreeConfig;
 import com.boundedteam.cogwork.common.utility.config.CogworkNbtConfig;
-import com.boundedteam.cogwork.common.utility.feature.CogworkFallenTreeFeature;
-import com.boundedteam.cogwork.common.utility.feature.CogworkLargeStoneBlobFeature;
-import com.boundedteam.cogwork.common.utility.feature.CogworkNbtFeature;
-import com.boundedteam.cogwork.common.utility.feature.CogworkStratifiedStoneFeature;
+import com.boundedteam.cogwork.common.utility.config.CogworkTagOreConfig;
+import com.boundedteam.cogwork.common.utility.feature.*;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.neoforged.bus.api.IEventBus;
@@ -25,6 +23,8 @@ public class CogworkFeatures {
             COGWORKFEATURES.register("large_stone_blob", () -> new CogworkLargeStoneBlobFeature(CogworkLargeStoneBlobFeature.Config.CODEC));
     public static final DeferredHolder<Feature<?>, CogworkStratifiedStoneFeature> STRATIFIED_STONE =
             COGWORKFEATURES.register("stratified_stone", () -> new CogworkStratifiedStoneFeature(CogworkStratifiedStoneFeature.Config.CODEC));
+    public static final DeferredHolder<Feature<?>, CogworkTagOreFeature> TAG_ORE =
+            COGWORKFEATURES.register("tag_ore", () -> new CogworkTagOreFeature(CogworkTagOreConfig.CODEC.codec()));
 
 
     public static void register(IEventBus eventBus) {
